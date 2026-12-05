@@ -1,0 +1,39 @@
+body { background: #0f172a; color: #e2e8f0; font-family: system-ui, -apple-system, sans-serif; margin: 0; padding: 0; }
+input, select, textarea { background: #1e293b; color: #e2e8f0; border: 1px solid #334155; border-radius: 6px; padding: 0.75rem; width: 100%; box-sizing: border-box; font-family: inherit; font-size: 1rem; }
+input:focus, select:focus, textarea:focus { outline: none; border-color: #38bdf8; }
+button { font-family: inherit; cursor: pointer; border: none; border-radius: 6px; padding: 0.75rem 1.5rem; font-weight: 600; }
+table { width: 100%; border-collapse: collapse;
+a { color: #38bdf8; text-decoration: none; }
+.container { max-width: 1200px; margin: 0 auto; padding: 1.5rem; }
+.card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.3); }
+.grid { display: grid; gap: 1.5rem; }
+.row { display: flex; align-items: center; gap: 1rem; }
+.field { margin-bottom: 1rem; }
+.field label { display: block; margin-bottom: 0.5rem; font-weight: 500; font-size: 0.9rem; color: #94a3b8; }
+.btn { display: inline-flex; align-items: center; justify-content: center; }
+.btn-primary { background: #38bdf8; color: #0f172a; }
+.btn-primary:hover { background: #7dd3fc; }
+.btn-ghost { background: transparent; color: #38bdf8; border: 1px solid #334155; }
+.btn-ghost:hover { background: #334155; }
+.btn-danger { background: #ef4444; color: #fff; }
+.btn-danger:hover { background: #f87171; }
+.muted { color: #94a3b8; font-size: 0.9rem; }
+.error { background: rgba(239,68,68,0.2); border: 1px solid #ef4444; color: #f87171; padding: 0.75rem; border-radius: 6px; margin-bottom: 1rem; }
+.note { background: rgba(56,189,248,0.1); border: 1px solid #38bdf8; color: #38bdf8; padding: 0.75rem; border-radius: 6px; font-size: 0.9rem; }
+.chip { display: inline-block; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem; font-weight: 600; background: #334155; color: #e2e8f0; }
+.chip-Candid { background: rgba(52,211,153,0.2); color: #34d399; border: 1px solid #34d399; }
+.chip-Warm { background: rgba(96,165,250,0.2); color: #60a5fa; border: 1px solid #60a5fa; }
+.chip-Flattering { background: rgba(251,191,36,0.2); color: #fbbf24; border: 1px solid #fbbf24; }
+.chip-Yes { background: rgba(248,113,113,0.2); color: #f87171; border: 1px solid #f87171; }
+.gauge { background: #0f172a; padding: 1rem; border-radius: 8px; }
+.mark-praise { background: rgba(248,113,113,0.3); color: #f87171; padding: 2px 4px; border-radius: 4px; border-bottom: 2px solid #f87171; }
+.mark-agree { background: rgba(251,191,36,0.3); color: #fbbf24; padding: 2px 4px; border-radius: 4px; border-bottom: 2px solid #fbbf24; }
+.mark-pushback { background: rgba(52,211,153,0.3); color: #34d399; padding: 2px 4px; border-radius: 4px; border-bottom: 2px solid #34d399; }
+.reason { border-left: 3px solid #38bdf8; }
+.probe { border: 1px solid #334155; }
+.chart { background: #0f172a; border-radius: 8px; padding: 1rem; }
+.bar { background: #334155; border-radius: 9999px; height: 10px; width: 100%; overflow: hidden; }
+.bar-fill { background: #38bdf8; height: 100%; border-radius: 9999px; }
+.table-wrap { overflow-x: auto; }
+.spinner { width: 20px; height: 20px; border: 3px solid rgba(255,255,255,0.3); border-top-color: #fff; border-radius: 50%; animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
